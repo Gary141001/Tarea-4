@@ -1,0 +1,797 @@
+                                                   The Jenner System                18:55 Friday, December 4, 2026     1
+
+                                                 The CONTENTS Procedure
+
+                          Data Set Name        WORK.ATTACKING         Observations          23
+                          Member Type          DATA                   Variables             9
+                          Engine               PARQUET                Indexes               0
+                          Created              12/04/2026 18:55:21    Deleted Observations  0
+                          Last Modified        12/04/2026 18:55:21    Compressed            NO
+                          Protection                                  Sorted                NO
+                          Data Set Type
+                          Label
+                          Encoding             utf-8  Unicode (UTF-8)
+
+
+                                             Engine/Host Dependent Information
+
+Filename           /tmp/work/r_1a34e18ac4e84554a605ee2ed03a481a/work/15e6dc47-2893-4cbe-b3eb-37a54762ea64/attacking.parquet
+Release Created    1.5.135
+Host Created       LINUX
+Inode Number       14913018
+Access Permission  rw-r--r--
+File Size (bytes)  6583
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                                            #    Variable        Type    Len
+
+                                            5    assists         Num       8
+                                            3    club            Char     20
+                                            6    corner_taken    Num       8
+                                            8    dribbles        Num       8
+                                            9    match_played    Num       8
+                                            7    offsides        Num       8
+                                            2    player_name     Char     30
+                                            4    position        Char     12
+                                            1    serial          Num       8
+
+                                                   The Jenner System                18:55 Friday, December 4, 2026     2
+
+                                                 The CONTENTS Procedure
+
+                          Data Set Name        WORK.ATTEMPTS          Observations          12
+                          Member Type          DATA                   Variables             9
+                          Engine               PARQUET                Indexes               0
+                          Created              12/04/2026 18:55:21    Deleted Observations  0
+                          Last Modified        12/04/2026 18:55:21    Compressed            NO
+                          Protection                                  Sorted                NO
+                          Data Set Type
+                          Label
+                          Encoding             utf-8  Unicode (UTF-8)
+
+
+                                             Engine/Host Dependent Information
+
+Filename           /tmp/work/r_1a34e18ac4e84554a605ee2ed03a481a/work/15e6dc47-2893-4cbe-b3eb-37a54762ea64/attempts.parquet
+Release Created    1.5.135
+Host Created       LINUX
+Inode Number       14913019
+Access Permission  rw-r--r--
+File Size (bytes)  6378
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                                           #    Variable          Type    Len
+
+                                           8    blocked           Num       8
+                                           3    club              Char     20
+                                           9    match_played      Num       8
+                                           7    off_target        Num       8
+                                           6    on_target         Num       8
+                                           2    player_name       Char     30
+                                           4    position          Char     12
+                                           1    serial            Num       8
+                                           5    total_attempts    Num       8
+
+                                                   The Jenner System                18:55 Friday, December 4, 2026     3
+
+                                                 The CONTENTS Procedure
+
+                          Data Set Name        WORK.GOALS             Observations          15
+                          Member Type          DATA                   Variables             13
+                          Engine               PARQUET                Indexes               0
+                          Created              12/04/2026 18:55:21    Deleted Observations  0
+                          Last Modified        12/04/2026 18:55:21    Compressed            NO
+                          Protection                                  Sorted                NO
+                          Data Set Type
+                          Label
+                          Encoding             utf-8  Unicode (UTF-8)
+
+
+                                           Engine/Host Dependent Information
+
+Filename           /tmp/work/r_1a34e18ac4e84554a605ee2ed03a481a/work/15e6dc47-2893-4cbe-b3eb-37a54762ea64/goals.parquet
+Release Created    1.5.135
+Host Created       LINUX
+Inode Number       14913020
+Access Permission  rw-r--r--
+File Size (bytes)  8657
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                                            #    Variable         Type    Len
+
+                                            3    club             Char     20
+                                            5    goals            Num       8
+                                            8    headers          Num       8
+                                           10    inside_area      Num       8
+                                            7    left_foot        Num       8
+                                           13    match_played     Num       8
+                                            9    others           Num       8
+                                           11    outside_areas    Num       8
+                                           12    penalties        Num       8
+                                            2    player_name      Char     30
+                                            4    position         Char     12
+                                            6    right_foot       Num       8
+                                            1    serial           Num       8
+
+                                                   The Jenner System                18:55 Friday, December 4, 2026     4
+
+                                                 The CONTENTS Procedure
+
+                          Data Set Name        WORK.ESTADISTICAS      Observations          29
+                          Member Type          DATA                   Variables             21
+                          Engine               PARQUET                Indexes               0
+                          Created              12/04/2026 18:55:21    Deleted Observations  0
+                          Last Modified        12/04/2026 18:55:21    Compressed            NO
+                          Protection                                  Sorted                NO
+                          Data Set Type
+                          Label
+                          Encoding             utf-8  Unicode (UTF-8)
+
+
+                                               Engine/Host Dependent Information
+
+Filename           /tmp/work/r_1a34e18ac4e84554a605ee2ed03a481a/work/15e6dc47-2893-4cbe-b3eb-37a54762ea64/estadisticas.parquet
+Release Created    1.5.135
+Host Created       LINUX
+Inode Number       14913035
+Access Permission  rw-r--r--
+File Size (bytes)  13598
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                                           #    Variable          Type    Len
+
+                                           5    assists           Num       8
+                                          13    blocked           Num       8
+                                           3    club              Char     20
+                                           6    corner_taken      Num       8
+                                           8    dribbles          Num       8
+                                          14    goals             Num       8
+                                          17    headers           Num       8
+                                          19    inside_area       Num       8
+                                          16    left_foot         Num       8
+                                           9    match_played      Num       8
+                                           7    offsides          Num       8
+                                          12    off_target        Num       8
+                                          11    on_target         Num       8
+                                          18    others            Num       8
+                                          20    outside_areas     Num       8
+                                          21    penalties         Num       8
+                                           2    player_name       Char     30
+                                           4    position          Char     12
+                                          15    right_foot        Num       8
+                                           1    serial            Num       8
+                                          10    total_attempts    Num       8
+
+                                                   The Jenner System                18:55 Friday, December 4, 2026     5
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  goals
+
+                                                        Moments
+
+                            N                          29    Sum Weights                 29
+                            Mean               6.86206897    Sum Observations           199
+                            Std Deviation      2.70877065    Variance            7.33743842
+                            Skewness           1.91667178    Kurtosis            2.95231298
+                            Uncorrected SS           1571    Corrected SS        205.448276
+                            Coeff Variation    39.4745471    Std Error Mean      0.50300608
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     6.862069     Std Deviation            2.70877
+                                 Median   6.000000     Variance                 7.33744
+                                 Mode     5.000000     Range                   10.00000
+                                                       Interquartile Range      2.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  13.64212    Pr > |t|    <.0001
+                                    Sign           M      14.5    Pr >= |M|   <.0001
+                                    Signed Rank    S     217.5    Pr >= |S|   <.0001
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max          15
+                                                99%               15
+                                                95%               13
+                                                90%               13
+                                                75% Q3             7
+                                                50% Median         6
+                                                25% Q1             5
+                                                10%                5
+                                                5%                 5
+                                                1%                 5
+                                                0% Min             5
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                                5        35         8         5
+                                                5        34        11         4
+                                                5        33        13         2
+                                                5        32        13         3
+                                                5        31        15         1
+
+
+                                                     Missing Values
+ 
+                                                         -----Percent Of-----
+                                          Missing                    Missing
+                                            Value   Count  All Obs       Obs
+
+                                                .       6    17.14    100.00
+
+                                                   The Jenner System                18:55 Friday, December 4, 2026     6
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  goals
+
+                                                        Moments
+
+                            N                          29    Sum Weights                 29
+                            Mean               6.86206897    Sum Observations           199
+                            Std Deviation      2.70877065    Variance            7.33743842
+                            Skewness           1.91667178    Kurtosis            2.95231298
+                            Uncorrected SS           1571    Corrected SS        205.448276
+                            Coeff Variation    39.4745471    Std Error Mean      0.50300608
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     6.862069     Std Deviation            2.70877
+                                 Median   6.000000     Variance                 7.33744
+                                 Mode     5.000000     Range                   10.00000
+                                                       Interquartile Range      2.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  13.64212    Pr > |t|    <.0001
+                                    Sign           M      14.5    Pr >= |M|   <.0001
+                                    Signed Rank    S     217.5    Pr >= |S|   <.0001
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max          15
+                                                99%               15
+                                                95%               13
+                                                90%               13
+                                                75% Q3             7
+                                                50% Median         6
+                                                25% Q1             5
+                                                10%                5
+                                                5%                 5
+                                                1%                 5
+                                                0% Min             5
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                                5        29         8         5
+                                                5        28        11         4
+                                                5        27        13         2
+                                                5        26        13         3
+                                                5        25        15         1
+
+                                                   The Jenner System                18:55 Friday, December 4, 2026     7
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  penalties
+
+                                                        Moments
+
+                            N                          29    Sum Weights                 29
+                            Mean               1.48275862    Sum Observations            43
+                            Std Deviation      0.98636018    Variance             0.9729064
+                            Skewness           -0.4283461    Kurtosis            -0.9644625
+                            Uncorrected SS             91    Corrected SS        27.2413793
+                            Coeff Variation    66.5219656    Std Error Mean      0.18316249
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     1.482759     Std Deviation            0.98636
+                                 Median   2.000000     Variance                 0.97291
+                                 Mode     2.000000     Range                    3.00000
+                                                       Interquartile Range      1.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  8.095318    Pr > |t|    <.0001
+                                    Sign           M        11    Pr >= |M|   <.0001
+                                    Signed Rank    S     126.5    Pr >= |S|   <.0001
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max           3
+                                                99%                3
+                                                95%                3
+                                                90%                3
+                                                75% Q3             2
+                                                50% Median         2
+                                                25% Q1             1
+                                                10%                0
+                                                5%                 0
+                                                1%                 0
+                                                0% Min             0
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                                0        20         2        28
+                                                0        19         2        29
+                                                0        18         3         1
+                                                0        17         3         2
+                                                0        15         3         3
+
+                                                   The Jenner System                18:55 Friday, December 4, 2026     8
+
+                         ---------------------------------------------------------------------
+                         |                            |               position               |
+                         |                            |--------------------------------------|
+                         |                            |  Defender  |  Forward   | Midfielder |
+                         |                            |------------+------------+------------|
+                         |                            |   goals    |   goals    |   goals    |
+                         |                            |------------+------------+------------|
+                         |                            |    Sum     |    Sum     |    Sum     |
+                         |----------------------------+------------+------------+------------|
+                         |club                        |            |            |            |
+                         |----------------------------|            |            |            |
+                         |Ajax                        |           .|       11.00|           .|
+                         |----------------------------+------------+------------+------------|
+                         |Atalanta                    |           .|        5.00|           .|
+                         |----------------------------+------------+------------+------------|
+                         |Bayern                      |           .|       23.00|       19.00|
+                         |----------------------------+------------+------------+------------|
+                         |Benfica                     |           .|        6.00|        7.00|
+                         |----------------------------+------------+------------+------------|
+                         |Dortmund                    |           .|           .|        5.00|
+                         |----------------------------+------------+------------+------------|
+                         |Leipzig                     |        5.00|           .|        7.00|
+                         |----------------------------+------------+------------+------------|
+                         |Liverpool                   |           .|        8.00|       10.00|
+                         |----------------------------+------------+------------+------------|
+                         |Man. City                   |        5.00|           .|       12.00|
+                         |----------------------------+------------+------------+------------|
+                         |Man. United                 |           .|        6.00|           .|
+                         |----------------------------+------------+------------+------------|
+                         |Paris                       |           .|       18.00|           .|
+                         |----------------------------+------------+------------+------------|
+                         |Real Madrid                 |           .|       20.00|        7.00|
+                         |----------------------------+------------+------------+------------|
+                         |Sheriff                     |        5.00|           .|           .|
+                         |----------------------------+------------+------------+------------|
+                         |Villarreal                  |           .|        7.00|       13.00|
+                         ---------------------------------------------------------------------
+
+                                                   The Jenner System                18:55 Friday, December 4, 2026     9
+
+                                                  The MEANS Procedure
+
+                                              Analysis Variable : goals
+
+                                             N
+   club                    position        Obs     N            Mean         Std Dev         Minimum         Maximum
+   -----------------------------------------------------------------------------------------------------------------
+   Ajax                    Forward           1     1      11.0000000               .      11.0000000      11.0000000
+
+   Atalanta                Forward           1     1       5.0000000               .       5.0000000       5.0000000
+
+   Bayern                  Forward           3     3       7.6666667       4.6188022       5.0000000      13.0000000
+
+                           Midfielder        2     2       9.5000000       4.9497475       6.0000000      13.0000000
+
+   Benfica                 Forward           1     1       6.0000000               .       6.0000000       6.0000000
+
+                           Midfielder        1     1       7.0000000               .       7.0000000       7.0000000
+
+   Dortmund                Midfielder        1     1       5.0000000               .       5.0000000       5.0000000
+
+   Leipzig                 Defender          1     1       5.0000000               .       5.0000000       5.0000000
+
+                           Midfielder        1     1       7.0000000               .       7.0000000       7.0000000
+
+   Liverpool               Forward           1     1       8.0000000               .       8.0000000       8.0000000
+
+                           Midfielder        2     2       5.0000000       0.0000000       5.0000000       5.0000000
+
+   Man. City               Defender          1     1       5.0000000               .       5.0000000       5.0000000
+
+                           Midfielder        2     2       6.0000000       1.4142136       5.0000000       7.0000000
+
+   Man. United             Forward           1     1       6.0000000               .       6.0000000       6.0000000
+
+   Paris                   Forward           3     3       6.0000000       1.0000000       5.0000000       7.0000000
+
+   Real Madrid             Forward           2     2      10.0000000       7.0710678       5.0000000      15.0000000
+
+                           Midfielder        1     1       7.0000000               .       7.0000000       7.0000000
+
+   Sheriff                 Defender          1     1       5.0000000               .       5.0000000       5.0000000
+
+   Villarreal              Forward           1     1       7.0000000               .       7.0000000       7.0000000
+
+                           Midfielder        2     2       6.5000000       0.7071068       6.0000000       7.0000000
+   -----------------------------------------------------------------------------------------------------------------
+
+                                                   The Jenner System                18:55 Friday, December 4, 2026    10
+
+                         ---------------------------------------------------------------------
+                         |                            |               position               |
+                         |                            |--------------------------------------|
+                         |                            |  Defender  |  Forward   | Midfielder |
+                         |                            |------------+------------+------------|
+                         |                            | penalties  | penalties  | penalties  |
+                         |                            |------------+------------+------------|
+                         |                            |    Sum     |    Sum     |    Sum     |
+                         |----------------------------+------------+------------+------------|
+                         |club                        |            |            |            |
+                         |----------------------------|            |            |            |
+                         |Ajax                        |           .|        1.00|           .|
+                         |----------------------------+------------+------------+------------|
+                         |Atalanta                    |           .|        2.00|           .|
+                         |----------------------------+------------+------------+------------|
+                         |Bayern                      |           .|        7.00|        3.00|
+                         |----------------------------+------------+------------+------------|
+                         |Benfica                     |           .|        1.00|        2.00|
+                         |----------------------------+------------+------------+------------|
+                         |Dortmund                    |           .|           .|        2.00|
+                         |----------------------------+------------+------------+------------|
+                         |Leipzig                     |        2.00|           .|        0.00|
+                         |----------------------------+------------+------------+------------|
+                         |Liverpool                   |           .|        1.00|        0.00|
+                         |----------------------------+------------+------------+------------|
+                         |Man. City                   |        2.00|           .|        4.00|
+                         |----------------------------+------------+------------+------------|
+                         |Man. United                 |           .|        0.00|           .|
+                         |----------------------------+------------+------------+------------|
+                         |Paris                       |           .|        4.00|           .|
+                         |----------------------------+------------+------------+------------|
+                         |Real Madrid                 |           .|        3.00|        2.00|
+                         |----------------------------+------------+------------+------------|
+                         |Sheriff                     |        2.00|           .|           .|
+                         |----------------------------+------------+------------+------------|
+                         |Villarreal                  |           .|        2.00|        3.00|
+                         ---------------------------------------------------------------------
+
+                                                   The Jenner System                18:55 Friday, December 4, 2026    11
+
+                                                  The MEANS Procedure
+
+                                            Analysis Variable : penalties
+
+                                             N
+   club                    position        Obs     N            Mean         Std Dev         Minimum         Maximum
+   -----------------------------------------------------------------------------------------------------------------
+   Ajax                    Forward           1     1       1.0000000               .       1.0000000       1.0000000
+
+   Atalanta                Forward           1     1       2.0000000               .       2.0000000       2.0000000
+
+   Bayern                  Forward           3     3       2.3333333       0.5773503       2.0000000       3.0000000
+
+                           Midfielder        2     2       1.5000000       2.1213203       0.0000000       3.0000000
+
+   Benfica                 Forward           1     1       1.0000000               .       1.0000000       1.0000000
+
+                           Midfielder        1     1       2.0000000               .       2.0000000       2.0000000
+
+   Dortmund                Midfielder        1     1       2.0000000               .       2.0000000       2.0000000
+
+   Leipzig                 Defender          1     1       2.0000000               .       2.0000000       2.0000000
+
+                           Midfielder        1     1       0.0000000               .       0.0000000       0.0000000
+
+   Liverpool               Forward           1     1       1.0000000               .       1.0000000       1.0000000
+
+                           Midfielder        2     2       0.0000000       0.0000000       0.0000000       0.0000000
+
+   Man. City               Defender          1     1       2.0000000               .       2.0000000       2.0000000
+
+                           Midfielder        2     2       2.0000000       0.0000000       2.0000000       2.0000000
+
+   Man. United             Forward           1     1       0.0000000               .       0.0000000       0.0000000
+
+   Paris                   Forward           3     3       1.3333333       1.1547005       0.0000000       2.0000000
+
+   Real Madrid             Forward           2     2       1.5000000       2.1213203       0.0000000       3.0000000
+
+                           Midfielder        1     1       2.0000000               .       2.0000000       2.0000000
+
+   Sheriff                 Defender          1     1       2.0000000               .       2.0000000       2.0000000
+
+   Villarreal              Forward           1     1       2.0000000               .       2.0000000       2.0000000
+
+                           Midfielder        2     2       1.5000000       0.7071068       1.0000000       2.0000000
+   -----------------------------------------------------------------------------------------------------------------
+
+                                                   The Jenner System                18:55 Friday, December 4, 2026    12
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  goals
+
+                                                        Moments
+
+                            N                          15    Sum Weights                 15
+                            Mean                      7.4    Sum Observations           111
+                            Std Deviation      3.11218802    Variance            9.68571429
+                            Skewness           1.61949193    Kurtosis            1.66562247
+                            Uncorrected SS            957    Corrected SS             135.6
+                            Coeff Variation    42.0565949    Std Error Mean      0.80356349
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     7.400000     Std Deviation            3.11219
+                                 Median   6.000000     Variance                 9.68571
+                                 Mode     6.000000     Range                   10.00000
+                                                       Interquartile Range      3.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t   9.20898    Pr > |t|    <.0001
+                                    Sign           M       7.5    Pr >= |M|   <.0001
+                                    Signed Rank    S        60    Pr >= |S|   <.0001
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max          15
+                                                99%               15
+                                                95%               15
+                                                90%               13
+                                                75% Q3             8
+                                                50% Median         6
+                                                25% Q1             5
+                                                10%                5
+                                                5%                 5
+                                                1%                 5
+                                                0% Min             5
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                                5        15         7         6
+                                                5        14         8         4
+                                                5        13        11         3
+                                                5        12        13         2
+                                                6        11        15         1
+
+                                                   The Jenner System                18:55 Friday, December 4, 2026    13
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  penalties
+
+                                                        Moments
+
+                            N                          15    Sum Weights                 15
+                            Mean               0.93333333    Sum Observations            14
+                            Std Deviation      1.09978353    Variance            1.20952381
+                            Skewness            0.8916462    Kurtosis            -0.4351693
+                            Uncorrected SS             30    Corrected SS        16.9333333
+                            Coeff Variation    117.833949    Std Error Mean      0.28396289
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     0.933333     Std Deviation            1.09978
+                                 Median   1.000000     Variance                 1.20952
+                                 Mode     0.000000     Range                    3.00000
+                                                       Interquartile Range      2.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  3.286815    Pr > |t|    0.0054
+                                    Sign           M         4    Pr >= |M|   0.0078
+                                    Signed Rank    S        18    Pr >= |S|   0.0078
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max           3
+                                                99%                3
+                                                95%                3
+                                                90%                3
+                                                75% Q3             2
+                                                50% Median         1
+                                                25% Q1             0
+                                                10%                0
+                                                5%                 0
+                                                1%                 0
+                                                0% Min             0
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                                0        14         1        10
+                                                0        13         2         6
+                                                0        12         2        15
+                                                0        11         3         1
+                                                0         9         3         2
+
+                                                   The Jenner System                18:55 Friday, December 4, 2026    14
+
+                                --------------------------------------------------------
+                                |                            |        position         |
+                                |                            |-------------------------|
+                                |                            |  Forward   | Midfielder |
+                                |                            |------------+------------|
+                                |                            |   goals    |   goals    |
+                                |                            |------------+------------|
+                                |                            |    Sum     |    Sum     |
+                                |----------------------------+------------+------------|
+                                |club                        |            |            |
+                                |----------------------------|            |            |
+                                |Ajax                        |       11.00|           .|
+                                |----------------------------+------------+------------|
+                                |Bayern                      |       13.00|        6.00|
+                                |----------------------------+------------+------------|
+                                |Benfica                     |        6.00|           .|
+                                |----------------------------+------------+------------|
+                                |Leipzig                     |           .|        7.00|
+                                |----------------------------+------------+------------|
+                                |Liverpool                   |        8.00|       10.00|
+                                |----------------------------+------------+------------|
+                                |Man. City                   |           .|        7.00|
+                                |----------------------------+------------+------------|
+                                |Man. United                 |        6.00|           .|
+                                |----------------------------+------------+------------|
+                                |Paris                       |       11.00|           .|
+                                |----------------------------+------------+------------|
+                                |Real Madrid                 |       20.00|           .|
+                                |----------------------------+------------+------------|
+                                |Villarreal                  |           .|        6.00|
+                                --------------------------------------------------------
+
+                                                   The Jenner System                18:55 Friday, December 4, 2026    15
+
+                                                  The MEANS Procedure
+
+                                              Analysis Variable : goals
+
+                                             N
+   club                    position        Obs     N            Mean         Std Dev         Minimum         Maximum
+   -----------------------------------------------------------------------------------------------------------------
+   Ajax                    Forward           1     1      11.0000000               .      11.0000000      11.0000000
+
+   Bayern                  Forward           1     1      13.0000000               .      13.0000000      13.0000000
+
+                           Midfielder        1     1       6.0000000               .       6.0000000       6.0000000
+
+   Benfica                 Forward           1     1       6.0000000               .       6.0000000       6.0000000
+
+   Leipzig                 Midfielder        1     1       7.0000000               .       7.0000000       7.0000000
+
+   Liverpool               Forward           1     1       8.0000000               .       8.0000000       8.0000000
+
+                           Midfielder        2     2       5.0000000       0.0000000       5.0000000       5.0000000
+
+   Man. City               Midfielder        1     1       7.0000000               .       7.0000000       7.0000000
+
+   Man. United             Forward           1     1       6.0000000               .       6.0000000       6.0000000
+
+   Paris                   Forward           2     2       5.5000000       0.7071068       5.0000000       6.0000000
+
+   Real Madrid             Forward           2     2      10.0000000       7.0710678       5.0000000      15.0000000
+
+   Villarreal              Midfielder        1     1       6.0000000               .       6.0000000       6.0000000
+   -----------------------------------------------------------------------------------------------------------------
+
+                                                   The Jenner System                18:55 Friday, December 4, 2026    16
+
+                                --------------------------------------------------------
+                                |                            |        position         |
+                                |                            |-------------------------|
+                                |                            |  Forward   | Midfielder |
+                                |                            |------------+------------|
+                                |                            | penalties  | penalties  |
+                                |                            |------------+------------|
+                                |                            |    Sum     |    Sum     |
+                                |----------------------------+------------+------------|
+                                |club                        |            |            |
+                                |----------------------------|            |            |
+                                |Ajax                        |        1.00|           .|
+                                |----------------------------+------------+------------|
+                                |Bayern                      |        3.00|        0.00|
+                                |----------------------------+------------+------------|
+                                |Benfica                     |        1.00|           .|
+                                |----------------------------+------------+------------|
+                                |Leipzig                     |           .|        0.00|
+                                |----------------------------+------------+------------|
+                                |Liverpool                   |        1.00|        0.00|
+                                |----------------------------+------------+------------|
+                                |Man. City                   |           .|        2.00|
+                                |----------------------------+------------+------------|
+                                |Man. United                 |        0.00|           .|
+                                |----------------------------+------------+------------|
+                                |Paris                       |        2.00|           .|
+                                |----------------------------+------------+------------|
+                                |Real Madrid                 |        3.00|           .|
+                                |----------------------------+------------+------------|
+                                |Villarreal                  |           .|        1.00|
+                                --------------------------------------------------------
+
+                                                   The Jenner System                18:55 Friday, December 4, 2026    17
+
+                                                  The MEANS Procedure
+
+                                            Analysis Variable : penalties
+
+                                             N
+   club                    position        Obs     N            Mean         Std Dev         Minimum         Maximum
+   -----------------------------------------------------------------------------------------------------------------
+   Ajax                    Forward           1     1       1.0000000               .       1.0000000       1.0000000
+
+   Bayern                  Forward           1     1       3.0000000               .       3.0000000       3.0000000
+
+                           Midfielder        1     1       0.0000000               .       0.0000000       0.0000000
+
+   Benfica                 Forward           1     1       1.0000000               .       1.0000000       1.0000000
+
+   Leipzig                 Midfielder        1     1       0.0000000               .       0.0000000       0.0000000
+
+   Liverpool               Forward           1     1       1.0000000               .       1.0000000       1.0000000
+
+                           Midfielder        2     2       0.0000000       0.0000000       0.0000000       0.0000000
+
+   Man. City               Midfielder        1     1       2.0000000               .       2.0000000       2.0000000
+
+   Man. United             Forward           1     1       0.0000000               .       0.0000000       0.0000000
+
+   Paris                   Forward           2     2       1.0000000       1.4142136       0.0000000       2.0000000
+
+   Real Madrid             Forward           2     2       1.5000000       2.1213203       0.0000000       3.0000000
+
+   Villarreal              Midfielder        1     1       1.0000000               .       1.0000000       1.0000000
+   -----------------------------------------------------------------------------------------------------------------
+
