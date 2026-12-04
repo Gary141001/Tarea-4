@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_estadisticas_merge",
+  "source_file": "Tarea 4. Equipo 6.sas",
+  "source_blob_sha": "8181dd41a0a65586cad1154c891d3075fa8f6e3b",
+  "source_commit": "8982733db81cf1a8fffcf4f896ef202388f6dfd2",
+  "notes": "Merge/subset/UNIVARIATE/TABULATE/MEANS steps from the script; the three xlsx imports are replaced by inline datalines holding the first rows (serial <= 12) of each workbook; prose lines and web_* macro calls removed; PROC SORT with OUTPUT= left out."
+}

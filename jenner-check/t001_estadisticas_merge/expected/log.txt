@@ -1,0 +1,270 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data attacking;
+5             infile datalines dsd truncover;
+6             input serial player_name :$30. club :$20. position :$12. assists corner_taken offsides dribbles match_played;
+7             datalines;
+31         ;
+32         run;
+NOTE: DATA WORK.ATTACKING
+
+NOTE: Processing inline DATALINES (23 lines)
+
+NOTE: The data set WORK.ATTACKING has 23 observations and 9 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+33
+34         data attempts;
+35            infile datalines dsd truncover;
+36            input serial player_name :$30. club :$20. position :$12. total_attempts on_target off_target blocked match_played;
+37            datalines;
+50         ;
+51         run;
+NOTE: DATA WORK.ATTEMPTS
+
+NOTE: Processing inline DATALINES (12 lines)
+
+NOTE: The data set WORK.ATTEMPTS has 12 observations and 9 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+52
+53         data goals;
+54            infile datalines dsd truncover;
+55            input serial player_name :$30. club :$20. position :$12. goals right_foot left_foot headers others inside_area outside_areas penalties match_played;
+56            datalines;
+72         ;
+73         run;
+NOTE: DATA WORK.GOALS
+
+NOTE: Processing inline DATALINES (15 lines)
+
+NOTE: The data set WORK.GOALS has 15 observations and 13 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+74
+75         proc contents data=attacking; run;
+NOTE: PROC CONTENTS data=WORK.ATTACKING
+
+76         proc contents data=attempts; run;
+NOTE: PROC CONTENTS data=WORK.ATTEMPTS
+
+77         proc contents data=goals; run;
+NOTE: PROC CONTENTS data=WORK.GOALS
+
+78
+79         data players;
+80            merge attacking (IN=a) attempts (IN=b) goals (IN=c);
+81            by serial;
+82         run;
+NOTE: DATA WORK.PLAYERS
+
+NOTE: MERGE statement has more than one data set with repeats of BY values.
+
+NOTE: There were 23 observations read from the data set WORK.ATTACKING.
+NOTE: There were 12 observations read from the data set WORK.ATTEMPTS.
+NOTE: There were 15 observations read from the data set WORK.GOALS.
+NOTE: The data set WORK.PLAYERS has 35 observations and 21 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+83
+84         data players_1;
+85            merge attacking (IN=a) attempts (IN=b) goals (IN=c);
+86            by serial;
+87            if a or b or c;
+88         run;
+NOTE: DATA WORK.PLAYERS_1
+
+NOTE: MERGE statement has more than one data set with repeats of BY values.
+
+NOTE: There were 23 observations read from the data set WORK.ATTACKING.
+NOTE: There were 12 observations read from the data set WORK.ATTEMPTS.
+NOTE: There were 15 observations read from the data set WORK.GOALS.
+NOTE: The data set WORK.PLAYERS_1 has 35 observations and 21 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+89
+90         data Estadisticas;
+91            merge attacking (IN=a) attempts (IN=b) goals (IN=c);
+92            by serial;
+93            if a or c and b;
+94         run;
+NOTE: DATA WORK.ESTADISTICAS
+
+NOTE: MERGE statement has more than one data set with repeats of BY values.
+
+NOTE: There were 23 observations read from the data set WORK.ATTACKING.
+NOTE: There were 12 observations read from the data set WORK.ATTEMPTS.
+NOTE: There were 15 observations read from the data set WORK.GOALS.
+NOTE: The data set WORK.ESTADISTICAS has 29 observations and 21 variables.
+NOTE: DATA elapsed:
+  wall  0.01 seconds
+  cpu   0.01 seconds
+95
+96         proc contents data=estadisticas; run;
+NOTE: PROC CONTENTS data=WORK.ESTADISTICAS
+
+97
+98         data players_3;
+99            merge attacking (IN=a) attempts (IN=b) goals (IN=c);
+100           by serial;
+101           if a and b and c;
+102        run;
+NOTE: DATA WORK.PLAYERS_3
+
+NOTE: MERGE statement has more than one data set with repeats of BY values.
+
+NOTE: There were 23 observations read from the data set WORK.ATTACKING.
+NOTE: There were 12 observations read from the data set WORK.ATTEMPTS.
+NOTE: There were 15 observations read from the data set WORK.GOALS.
+NOTE: The data set WORK.PLAYERS_3 has 11 observations and 21 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+103
+104        data  Estadisticas_Goleadores;
+105             set Estadisticas(where=(goals>=5));
+106             run;
+NOTE: DATA WORK.ESTADISTICAS_GOLEADORES
+
+
+NOTE: There were 29 observations read from the data set WORK.ESTADISTICAS.
+      WHERE goals>=5;
+NOTE: The data set WORK.ESTADISTICAS_GOLEADORES has 29 observations and 21 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+107
+108        data  Estadisticas_Asistencias;
+109             set Estadisticas(where=(assists>=4));
+110             run;
+NOTE: DATA WORK.ESTADISTICAS_ASISTENCIAS
+
+
+NOTE: There were 11 observations read from the data set WORK.ESTADISTICAS.
+      WHERE assists>=4;
+NOTE: The data set WORK.ESTADISTICAS_ASISTENCIAS has 11 observations and 21 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+111
+112        data  Estadisticas_Barcelona;
+113             set Estadisticas;
+114             where club like '%Barcelon%';
+115             run;
+NOTE: DATA WORK.ESTADISTICAS_BARCELONA
+
+
+NOTE: There were 0 observations read from the data set WORK.ESTADISTICAS.
+      WHERE club like '%Barcelon%';
+NOTE: The data set WORK.ESTADISTICAS_BARCELONA has 0 observations and 21 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+116
+117        data goals_1(keep=goals  position );
+118              set Estadisticas;
+119        run;
+NOTE: DATA WORK.GOALS_1
+
+
+NOTE: There were 29 observations read from the data set WORK.ESTADISTICAS.
+NOTE: The data set WORK.GOALS_1 has 29 observations and 2 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+120
+121        proc univariate data=players;
+122                var goals;
+123        run;
+NOTE: PROC UNIVARIATE
+124
+125        proc univariate data=Estadisticas;
+126                var goals;
+127        run;
+NOTE: PROC UNIVARIATE
+128
+129        proc univariate data=Estadisticas;
+130                var penalties;
+131        run;
+NOTE: PROC UNIVARIATE
+132
+133        proc tabulate data=Estadisticas;
+134               var goals;
+135               class club position;
+136               table club, position*goals;
+137        run;
+NOTE: PROC TABULATE
+138
+139        proc means data=Estadisticas;
+140                class club position;
+141                 var goals;
+142                 output out=mean_goals;
+143        run;
+NOTE: PROC MEANS
+NOTE: Output dataset WORK.MEAN_GOALS has 185 observations and 6 variables.
+NOTE: PROC MEANS statement used.
+144
+145        proc tabulate data=Estadisticas;
+146               var penalties;
+147               class club position;
+148               table club, position*penalties;
+149        run;
+NOTE: PROC TABULATE
+150
+151        proc means data=Estadisticas;
+152                    class club position;
+153                    var penalties;
+154                    output out=mean_penalties;
+155        run;
+NOTE: PROC MEANS
+NOTE: Output dataset WORK.MEAN_PENALTIES has 185 observations and 6 variables.
+NOTE: PROC MEANS statement used.
+156
+157        proc univariate data=goals;
+158                var goals;
+159        run;
+NOTE: PROC UNIVARIATE
+160
+161        proc univariate data=goals;
+162                var penalties;
+163        run;
+NOTE: PROC UNIVARIATE
+164
+165        proc tabulate data=goals;
+166               var goals;
+167               class club position;
+168               table club, position*goals;
+169        run;
+NOTE: PROC TABULATE
+170
+171        proc means data=goals;
+172                    class club position;
+173                    var goals;
+174                    output out=mean_goals;
+175        run;
+NOTE: PROC MEANS
+NOTE: Output dataset WORK.MEAN_GOALS has 125 observations and 6 variables.
+NOTE: PROC MEANS statement used.
+176
+177        proc tabulate data=goals;
+178               var penalties;
+179               class club position;
+180               table club, position*penalties;
+181        run;
+NOTE: PROC TABULATE
+182
+183        proc means data=goals;
+184                    class club position;
+185                    var penalties;
+186                    output out=mean_penalties;
+187        run;
+NOTE: PROC MEANS
+NOTE: Output dataset WORK.MEAN_PENALTIES has 125 observations and 6 variables.
+NOTE: PROC MEANS statement used.
